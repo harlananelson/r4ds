@@ -109,7 +109,7 @@ For example, this code tells us the total number of checkouts per year:
 #| cache: true
 seattle_csv |> 
   group_by(CheckoutYear) |> 
-  summarise(Checkouts = sum(Checkouts)) |> 
+  summarize(Checkouts = sum(Checkouts)) |>
   arrange(CheckoutYear) |> 
   collect()
 ```
