@@ -924,12 +924,12 @@ There are two other coordinate systems that are occasionally helpful.
     #| fig-alt: |
     #|   There are two plots. On the left is a bar chart of clarity of diamonds, 
     #|   on the right is a Coxcomb chart of the same data.
-    bar <- ggplot(data = diamonds) + 
+    bar <- ggplot(diamonds) +
       geom_bar(
-        mapping = aes(x = clarity, fill = clarity), 
+        aes(x = clarity, fill = clarity),
         show.legend = FALSE,
         width = 1
-      ) + 
+      ) +
       theme(aspect.ratio = 1)
 
     bar + coord_flip()
