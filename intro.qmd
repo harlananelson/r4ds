@@ -304,7 +304,7 @@ contributors <- contributors |>
   filter(!login %in% c("hadley", "garrettgman", "mine-cetinkaya-rundel")) |> 
   mutate(
     login = paste0("\\@", login),
-    desc = ifelse(is.na(name), login, paste0(name, " (", login, ")"))
+    desc = if_else(is.na(name), login, paste0(name, " (", login, ")"))
   )
 
 cat("This book was written in the open, and many people contributed via pull requests. A special thanks to all ",nrow(contributors), " of you who contributed improvements via GitHub pull requests (in alphabetical order by username): ", sep = "")
